@@ -11,6 +11,20 @@ Laden Sie das Image von [Mega.nz](https://mega.nz/folder/aMsQmYiI#wA3YkpwC0eikdY
 
 # Installation
 
+## Inbetriebnahme Raspberry-Server
+
 Stecken Sie das Power-Kabel des Raspberry Pi ein und legen Sie die Micro-SD Karte ein. Verbinden Sie das Raspberry Pi via Kabel über USB oder über Wifi mit Ihrem Netzwerk ([Anleitung: Raspberry Pi mit Wifi verbinden](https://www.elektronik-kompendium.de/sites/raspberry-pi/1912221.htm)). 
 
-Rufen Sie auf einem anderen mit Ihrem Netwerk verbundenen Gerät [http://dashboard](http://dashboard) über einen Browser auf.
+## Änderung des Default-Password
+
+Rufen Sie auf einem anderen mit Ihrem Netwerk verbundenen Gerät [http://dashboard](http://dashboard) über einen Browser auf. Sie sollten nun den folgenden Screen sehen:
+
+![Anmeldebildschirm](https://github.com/Glopsch/dashboard/blob/main/media/Anmeldebildschirm.png)
+
+Klicken Sie auf "Zur Ersteinrichtung". Nun sehen Sie folgenden Bildschirm: 
+
+![Ersteinrichtung](https://github.com/Glopsch/dashboard/blob/main/media/Ersteinrichtung.png) 
+
+Geben Sie nun unter "Initialpassword" _web-dashboard_ ein. Nun legen Sie ein eigenes Password für sich fest. Hier können Sie sich ein sicheres Password generieren: [Password-Generator](https://1password.com/de/password-generator/). Sie sind nun angemeldet und sehen das Dashboard. Ab sofort können Sie sich mit dem soeben von Ihnen festgelegten Password über den normalen Anmeldebildschirm einloggen.
+
+Zur Orientierung auf der Website siehe auch [Website](https://github.com/Glopsch/dashboard/wiki/Website)
