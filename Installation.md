@@ -7,7 +7,7 @@
 
 # Vorbereitung
 
-Laden Sie das Image von [Mega.nz](https://mega.nz/folder/aMsQmYiI#wA3YkpwC0eikdYVLwUACZg), entpacken es und übertragen es auf die Micro SD-Karte. Für das Flashen des Image auf die SD-Karte kann der Win32 DiskImager verwendet werden -> [Download](https://sourceforge.net/projects/win32diskimager/)
+Laden Sie das Image von [Mega.nz](https://mega.nz/folder/aMsQmYiI#wA3YkpwC0eikdYVLwUACZg), entpacken es und übertragen es auf die Micro SD-Karte. Für das Formatieren der SD-Karte kann [SD Card Formatter](https://www.sdcard.org/downloads/formatter/) verwendet werden, für das Flashen des Image auf die SD-Karte wird [Etcher](https://www.balena.io/etcher/) empfohlen.
 
 # Installation
 
