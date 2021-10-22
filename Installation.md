@@ -15,7 +15,7 @@ Laden Sie das Image von [Mega.nz](https://mega.nz/folder/aMsQmYiI#wA3YkpwC0eikdY
 
 ## Inbetriebnahme Raspberry-Server
 
-Stecken Sie das Power-Kabel des Raspberry Pi ein und legen Sie die Micro-SD Karte ein. Verbinden Sie das Raspberry Pi via Kabel über USB oder über Wifi mit Ihrem Netzwerk ([Anleitung: Raspberry Pi mit Wifi verbinden](https://www.elektronik-kompendium.de/sites/raspberry-pi/1912221.htm)). 
+Stecken Sie das Power-Kabel des Raspberry Pi ein und legen Sie die Micro-SD Karte ein. Verbinden Sie das Raspberry Pi via Ethernet-Kabel oder über Wifi mit Ihrem Netzwerk ([Anleitung: Raspberry Pi mit Wifi verbinden](https://www.elektronik-kompendium.de/sites/raspberry-pi/1912221.htm)). 
 
 ## Änderung des Default-Password
 
