@@ -4,7 +4,7 @@
 * Micro SD Karte min. 4 GB
 * Ethernet Kabel
 
-*getestet mit Raspberry 3B+, Treiber für andere Raspberry Versionen müssten aber im Image enthalten sein
+*getestet mit Raspberry 3B+, Treiber für andere Raspberry Versionen sind im Image enthalten sein
 
 # Vorbereitung
 
