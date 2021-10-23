@@ -1,7 +1,8 @@
 # Benötigte Hardware
 
-* Raspberry Pi 3 oder neuer* -> [Hersteller Homepage](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/)
-* Micro SD Karte min. 2,7 GB
+* Raspberry Pi 2 oder neuer* -> [Hersteller Homepage](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/)
+* Micro SD Karte min. 4 GB
+* Ethernet Kabel
 
 *getestet mit Raspberry 3B+, Treiber für andere Raspberry Versionen müssten aber im Image enthalten sein
 
@@ -15,7 +16,7 @@ Laden Sie das Image von [Mega.nz](https://mega.nz/folder/aMsQmYiI#wA3YkpwC0eikdY
 
 ## Inbetriebnahme Raspberry-Server
 
-Stecken Sie das Power-Kabel des Raspberry Pi ein und legen Sie die Micro-SD Karte ein. Verbinden Sie das Raspberry Pi via Ethernet-Kabel oder über Wifi mit Ihrem Netzwerk ([Anleitung: Raspberry Pi mit Wifi verbinden](https://www.elektronik-kompendium.de/sites/raspberry-pi/1912221.htm)). 
+Stecken Sie das Power-Kabel des Raspberry Pi ein und legen Sie die Micro-SD Karte ein. Verbinden Sie das Raspberry Pi via Ethernet-Kabel mit Ihrem Netzwerk.
 
 ## Änderung des Default-Password
 
@@ -23,7 +24,7 @@ Rufen Sie auf einem anderen mit Ihrem Netwerk verbundenen Gerät [http://dashboa
 
 ![Anmeldebildschirm](https://github.com/Glopsch/dashboard/blob/main/media/Anmeldebildschirm.png)
 
-Klicken Sie auf "Zur Ersteinrichtung". Nun sehen Sie folgenden Bildschirm: 
+Klicken Sie auf "Zur Ersteinrichtung". Nun sehen Sie folgenden Bildschirm:
 
 ![Ersteinrichtung](https://github.com/Glopsch/dashboard/blob/main/media/Ersteinrichtung.png) 
 
