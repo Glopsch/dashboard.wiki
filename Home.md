@@ -10,7 +10,7 @@ Schritt für Schritt Anleitung für die erste Installation des für die Funktion
 
 # [Website](https://github.com/Glopsch/dashboard/wiki/Website)
 
-Übersicht über die Elemente der Website, über welche der User das Dashboard einsieht und bedient. Inklusive Screencast.
+Übersicht über die Elemente der Website, über welche der User das Dashboard einsieht und bedient.
 
 # [Technische Dokumentation](https://github.com/Glopsch/dashboard/wiki/Technische-Dokumentation)
 
