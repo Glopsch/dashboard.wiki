@@ -8,9 +8,19 @@
 
 # Vorbereitung
 
-Laden Sie das Image von [Mega.nz](https://mega.nz/folder/aMsQmYiI#wA3YkpwC0eikdYVLwUACZg), entpacken es mit einem Zip Programm (z.B [7-Zip](https://www.7-zip.de/)) und übertragen es auf die Micro SD-Karte. Für das Formatieren der SD-Karte kann [SD Card Formatter](https://www.sdcard.org/downloads/formatter/) verwendet werden, für das Flashen des Image auf die SD-Karte wird [Etcher](https://www.balena.io/etcher/) empfohlen.
+Laden Sie das Image von [Mega.nz](https://mega.nz/folder/aMsQmYiI#wA3YkpwC0eikdYVLwUACZg), entpacken es mit einem Zip Programm (z.B [7-Zip](https://www.7-zip.de/)) und übertragen es auf die Micro SD-Karte. Für das Formatieren der SD-Karte kann [SD Card Formatter](https://www.sdcard.org/downloads/formatter/) verwendet werden, für das Flashen des Image auf die SD-Karte wird [Etcher](https://www.balena.io/etcher/) empfohlen. Für beide Vorgänge kann auch der [Win32 DiskImager](https://sourceforge.net/projects/win32diskimager/) verwendet werden.
 
-![SD Formatter](https://github.com/Glopsch/dashboard/blob/main/media/SD_Formatter.png) ![Etcher](https://github.com/Glopsch/dashboard/blob/main/media/Etcher.PNG)
+## SD Formatter (SD Formatierung)
+
+![SD Formatter](https://github.com/Glopsch/dashboard/blob/main/media/SD_Formatter.png) 
+
+## Etcher (Neues Image flashen)
+
+![Etcher](https://github.com/Glopsch/dashboard/blob/main/media/Etcher.PNG) 
+
+## Win32 DiskImager (Formatierung und neues Image flashen)
+
+![Win32 DiskImager](https://github.com/Glopsch/dashboard/blob/main/media/DiskImager32.png)
 
 # Installation
 
