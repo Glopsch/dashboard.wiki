@@ -1,3 +1,3 @@
-[![Webbasiertes Dashboard | Tutorial](https://yt-embed.herokuapp.com/embed?FMYRDGdq8UI)](https://www.youtube.com/watch?v=FMYRDGdq8UI "Webbasiertes Dashboard | Tutorial")
+[![Webbasiertes Dashboard | Tutorial](https://yt-embed.herokuapp.com/embed?v=FMYRDGdq8UI)](https://www.youtube.com/watch?v=FMYRDGdq8UI "Webbasiertes Dashboard | Tutorial")
 
 In diesem Video begleiten wir Sie durch die Installation des Webservers und zeigen erste Schritte auf der Oberfläche des Web Dashboard. Die Inhalte können Sie auch nachlesen unter [Installation](https://github.com/Glopsch/dashboard/wiki/Installation) und [Website](https://github.com/Glopsch/dashboard/wiki/Website).
