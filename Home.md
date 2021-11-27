@@ -15,5 +15,6 @@ Schritt für Schritt Anleitung für die erste Installation des für die Funktion
 # [Technische Dokumentation](https://github.com/Glopsch/dashboard/wiki/Technische-Dokumentation)
 
 Beschreibung der technischen Umsetzung des Dashboard mit zwei Elementen:
+* Installation
+* Webserver
 * Scanvorgänge
-* Website
